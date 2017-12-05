@@ -17,8 +17,8 @@ title: Your Title
 ---
 ```
 
-Then copy your **news** content in this new file.
-Add an explanation at the bottom.
+Then copy your **news** content in this new file.   
+Add an explanation at the bottom.   
 and validate.
 
 This article will appear after a while.
